@@ -1,24 +1,5 @@
 {
-  "generated_at": "2026-11-29 01:55:02",
+  "generated_at": "2026-11-30 02:31:56",
   "lookback_days": 5,
-  "signals": [
-    {
-      "ticker": "AES",
-      "date": "2026-11-24",
-      "score": 3,
-      "close": 15.03
-    },
-    {
-      "ticker": "LNTH",
-      "date": "2026-11-24",
-      "score": 2,
-      "close": 102.19
-    },
-    {
-      "ticker": "CPB",
-      "date": "2026-11-24",
-      "score": 1,
-      "close": 24.17
-    }
-  ]
+  "signals": []
 }
