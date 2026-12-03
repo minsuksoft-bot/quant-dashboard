@@ -1,168 +1,192 @@
 {
-  "generated_at": "2026-12-02 16:37:50",
+  "generated_at": "2026-12-03 20:55:32",
   "lookback_days": 5,
   "signals": [
     {
-      "ticker": "MDLZ",
-      "date": "2026-11-30",
-      "score": 3,
-      "close": 67.32
-    },
-    {
       "ticker": "EXC",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "score": 3,
-      "close": 46.25
-    },
-    {
-      "ticker": "WEC",
-      "date": "2026-11-30",
-      "score": 3,
-      "close": 118.81
-    },
-    {
-      "ticker": "PTC",
-      "date": "2026-11-30",
-      "score": 3,
-      "close": 196.53
+      "close": 46.19
     },
     {
       "ticker": "SO",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
+      "score": 3,
+      "close": 96.21
+    },
+    {
+      "ticker": "O",
+      "date": "2026-12-01",
+      "score": 3,
+      "close": 59.57
+    },
+    {
+      "ticker": "YUM",
+      "date": "2026-12-01",
+      "score": 3,
+      "close": 167.07
+    },
+    {
+      "ticker": "WEC",
+      "date": "2026-12-01",
+      "score": 3,
+      "close": 119.32
+    },
+    {
+      "ticker": "ZBH",
+      "date": "2026-12-01",
+      "score": 3,
+      "close": 105.74
+    },
+    {
+      "ticker": "EW",
+      "date": "2026-12-01",
+      "score": 3,
+      "close": 105.12
+    },
+    {
+      "ticker": "PG",
+      "date": "2026-12-01",
       "score": 2,
-      "close": 95.91
+      "close": 175.27
     },
     {
       "ticker": "DUK",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "score": 2,
-      "close": 131.65
+      "close": 131.42
     },
     {
       "ticker": "EIX",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "score": 2,
-      "close": 63.35
+      "close": 64.14
     },
     {
-      "ticker": "CMS",
-      "date": "2026-11-30",
+      "ticker": "BIIB",
+      "date": "2026-12-01",
       "score": 2,
-      "close": 71.29
+      "close": 308.42
     },
     {
-      "ticker": "ES",
+      "ticker": "AWK",
+      "date": "2026-12-01",
+      "score": 2,
+      "close": 155.05
+    },
+    {
+      "ticker": "PRCT",
+      "date": "2026-12-01",
+      "score": 2,
+      "close": 29.02
+    },
+    {
+      "ticker": "RPRX",
+      "date": "2026-12-01",
+      "score": 2,
+      "close": 72.26
+    },
+    {
+      "ticker": "REGN",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 999.32
+    },
+    {
+      "ticker": "JAZZ",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 257.9
+    },
+    {
+      "ticker": "NOC",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 585.2
+    },
+    {
+      "ticker": "PEG",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 76.83
+    },
+    {
+      "ticker": "XEL",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 82.43
+    },
+    {
+      "ticker": "EPAM",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 167.55
+    },
+    {
+      "ticker": "LUV",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 47.12
+    },
+    {
+      "ticker": "ARGX",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 1193.03
+    },
+    {
+      "ticker": "CHKP",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 176.81
+    },
+    {
+      "ticker": "CDW",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 181.69
+    },
+    {
+      "ticker": "MAS",
+      "date": "2026-12-01",
+      "score": 1,
+      "close": 87.32
+    },
+    {
+      "ticker": "MCD",
       "date": "2026-11-30",
       "score": 2,
-      "close": 72.08
+      "close": 280.82
     },
     {
       "ticker": "VLTO",
       "date": "2026-11-30",
       "score": 2,
-      "close": 119.31
-    },
-    {
-      "ticker": "RPRX",
-      "date": "2026-11-30",
-      "score": 2,
-      "close": 72.11
+      "close": 119.81
     },
     {
       "ticker": "CMG",
       "date": "2026-11-30",
       "score": 1,
-      "close": 38.41
-    },
-    {
-      "ticker": "PG",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 173.82
-    },
-    {
-      "ticker": "VZ",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 47.56
+      "close": 38.67
     },
     {
       "ticker": "FERG",
       "date": "2026-11-30",
       "score": 1,
-      "close": 259.05
-    },
-    {
-      "ticker": "IDXX",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 718.78
-    },
-    {
-      "ticker": "PRCH",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 22.05
+      "close": 260.88
     },
     {
       "ticker": "PCG",
       "date": "2026-11-30",
       "score": 1,
-      "close": 14.62
+      "close": 14.64
     },
     {
       "ticker": "IBP",
       "date": "2026-11-30",
       "score": 1,
-      "close": 243.84
-    },
-    {
-      "ticker": "DGX",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 268.2
-    },
-    {
-      "ticker": "TFX",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 167.32
-    },
-    {
-      "ticker": "KTB",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 84.1
-    },
-    {
-      "ticker": "FNF",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 45.54
-    },
-    {
-      "ticker": "MAS",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 86.93
-    },
-    {
-      "ticker": "AEE",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 114.98
-    },
-    {
-      "ticker": "RBA",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 96.96
-    },
-    {
-      "ticker": "AES",
-      "date": "2026-11-27",
-      "score": 2,
-      "close": 15.04
+      "close": 246.53
     }
   ]
 }
