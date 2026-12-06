@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 02:48:10",
+  "generated_at": "2026-12-06 02:09:00",
   "lookback_days": 5,
   "signals": [
     {
@@ -199,30 +199,6 @@
       "date": "2026-12-01",
       "score": 1,
       "close": 270.37
-    },
-    {
-      "ticker": "VLTO",
-      "date": "2026-11-30",
-      "score": 2,
-      "close": 120.33
-    },
-    {
-      "ticker": "CMG",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 38.65
-    },
-    {
-      "ticker": "PCG",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 14.57
-    },
-    {
-      "ticker": "IBP",
-      "date": "2026-11-30",
-      "score": 1,
-      "close": 241.71
     }
   ]
 }
