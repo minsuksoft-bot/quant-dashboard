@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 02:09:00",
+  "generated_at": "2026-12-07 02:20:03",
   "lookback_days": 5,
   "signals": [
     {
@@ -121,84 +121,6 @@
       "date": "2026-12-02",
       "score": 1,
       "close": 28.63
-    },
-    {
-      "ticker": "PG",
-      "date": "2026-12-01",
-      "score": 2,
-      "close": 175.88
-    },
-    {
-      "ticker": "VZ",
-      "date": "2026-12-01",
-      "score": 2,
-      "close": 48.45
-    },
-    {
-      "ticker": "EIX",
-      "date": "2026-12-01",
-      "score": 2,
-      "close": 64.37
-    },
-    {
-      "ticker": "PRCT",
-      "date": "2026-12-01",
-      "score": 2,
-      "close": 27.64
-    },
-    {
-      "ticker": "RPRX",
-      "date": "2026-12-01",
-      "score": 2,
-      "close": 72.76
-    },
-    {
-      "ticker": "REGN",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 1018.84
-    },
-    {
-      "ticker": "JAZZ",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 258.46
-    },
-    {
-      "ticker": "NOC",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 586.8
-    },
-    {
-      "ticker": "IDXX",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 721.02
-    },
-    {
-      "ticker": "ARGX",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 1187.72
-    },
-    {
-      "ticker": "A",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 184.37
-    },
-    {
-      "ticker": "CHKP",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 181.75
-    },
-    {
-      "ticker": "DGX",
-      "date": "2026-12-01",
-      "score": 1,
-      "close": 270.37
     }
   ]
 }
