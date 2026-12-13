@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 10:54:45",
+  "generated_at": "2026-12-13 09:00:48",
   "lookback_days": 5,
   "signals": [
     {
@@ -79,24 +79,6 @@
       "date": "2026-12-08",
       "score": 1,
       "close": 234.27
-    },
-    {
-      "ticker": "MLM",
-      "date": "2026-12-07",
-      "score": 2,
-      "close": 561.0
-    },
-    {
-      "ticker": "PRCH",
-      "date": "2026-12-07",
-      "score": 2,
-      "close": 23.39
-    },
-    {
-      "ticker": "CMG",
-      "date": "2026-12-07",
-      "score": 1,
-      "close": 40.01
     }
   ]
 }
