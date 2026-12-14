@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 09:00:48",
+  "generated_at": "2026-12-14 09:25:14",
   "lookback_days": 5,
   "signals": [
     {
@@ -61,24 +61,6 @@
       "date": "2026-12-09",
       "score": 1,
       "close": 301.84
-    },
-    {
-      "ticker": "NCLH",
-      "date": "2026-12-08",
-      "score": 2,
-      "close": 19.09
-    },
-    {
-      "ticker": "GE",
-      "date": "2026-12-08",
-      "score": 1,
-      "close": 346.19
-    },
-    {
-      "ticker": "HWM",
-      "date": "2026-12-08",
-      "score": 1,
-      "close": 234.27
     }
   ]
 }
