@@ -1,66 +1,78 @@
 {
-  "generated_at": "2026-12-14 09:25:14",
+  "generated_at": "2026-12-15 15:19:15",
   "lookback_days": 5,
   "signals": [
     {
       "ticker": "VTR",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "score": 3,
-      "close": 88.69
+      "close": 89.68
     },
     {
       "ticker": "LNTH",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "score": 3,
-      "close": 102.1
+      "close": 102.11
     },
     {
-      "ticker": "PEN",
-      "date": "2026-12-09",
+      "ticker": "CZR",
+      "date": "2026-12-11",
       "score": 3,
-      "close": 323.35
+      "close": 29.46
+    },
+    {
+      "ticker": "EW",
+      "date": "2026-12-11",
+      "score": 3,
+      "close": 105.6
+    },
+    {
+      "ticker": "PTC",
+      "date": "2026-12-11",
+      "score": 3,
+      "close": 196.51
     },
     {
       "ticker": "MKTX",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "score": 3,
-      "close": 165.87
+      "close": 165.9
     },
     {
-      "ticker": "MCD",
-      "date": "2026-12-09",
+      "ticker": "WELL",
+      "date": "2026-12-11",
       "score": 2,
-      "close": 283.78
+      "close": 256.4
+    },
+    {
+      "ticker": "BB",
+      "date": "2026-12-11",
+      "score": 2,
+      "close": 11.0
+    },
+    {
+      "ticker": "AMT",
+      "date": "2026-12-11",
+      "score": 1,
+      "close": 190.24
     },
     {
       "ticker": "YUMC",
-      "date": "2026-12-09",
-      "score": 2,
-      "close": 52.25
-    },
-    {
-      "ticker": "TFX",
-      "date": "2026-12-09",
-      "score": 2,
-      "close": 166.98
-    },
-    {
-      "ticker": "COR",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "score": 1,
-      "close": 361.72
+      "close": 52.6
     },
     {
-      "ticker": "BBIO",
-      "date": "2026-12-09",
-      "score": 1,
-      "close": 89.86
+      "ticker": "HWM",
+      "date": "2026-12-10",
+      "score": 3,
+      "close": 240.13
     },
     {
-      "ticker": "BIIB",
-      "date": "2026-12-09",
-      "score": 1,
-      "close": 301.84
+      "ticker": "PRCT",
+      "date": "2026-12-10",
+      "score": 3,
+      "close": 29.28
     }
   ]
 }
