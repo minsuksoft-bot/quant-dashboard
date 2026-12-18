@@ -1,5 +1,60 @@
 {
-  "generated_at": "2026-12-17 01:44:18",
+  "generated_at": "2026-12-18 00:17:48",
   "lookback_days": 5,
-  "signals": []
+  "signals": [
+    {
+      "ticker": "MKTX",
+      "date": "2026-12-15",
+      "score": 3,
+      "close": 167.12
+    },
+    {
+      "ticker": "DG",
+      "date": "2026-12-15",
+      "score": 2,
+      "close": 140.44
+    },
+    {
+      "ticker": "DUOL",
+      "date": "2026-12-15",
+      "score": 2,
+      "close": 172.18
+    },
+    {
+      "ticker": "CVNA",
+      "date": "2026-12-15",
+      "score": 1,
+      "close": 77.37
+    },
+    {
+      "ticker": "THC",
+      "date": "2026-12-15",
+      "score": 1,
+      "close": 295.11
+    },
+    {
+      "ticker": "MOD",
+      "date": "2026-12-15",
+      "score": 1,
+      "close": 253.21
+    },
+    {
+      "ticker": "OC",
+      "date": "2026-12-14",
+      "score": 2,
+      "close": 129.26
+    },
+    {
+      "ticker": "BB",
+      "date": "2026-12-14",
+      "score": 2,
+      "close": 11.71
+    },
+    {
+      "ticker": "AMT",
+      "date": "2026-12-14",
+      "score": 1,
+      "close": 196.13
+    }
+  ]
 }
