@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-18 00:17:48",
+  "generated_at": "2026-12-19 00:10:24",
   "lookback_days": 5,
   "signals": [
+    {
+      "ticker": "PDD",
+      "date": "2026-12-16",
+      "score": 3,
+      "close": 87.51
+    },
+    {
+      "ticker": "MLM",
+      "date": "2026-12-16",
+      "score": 3,
+      "close": 545.24
+    },
+    {
+      "ticker": "OLLI",
+      "date": "2026-12-16",
+      "score": 3,
+      "close": 98.55
+    },
+    {
+      "ticker": "DG",
+      "date": "2026-12-16",
+      "score": 2,
+      "close": 141.21
+    },
+    {
+      "ticker": "PRCH",
+      "date": "2026-12-16",
+      "score": 2,
+      "close": 23.87
+    },
+    {
+      "ticker": "TDG",
+      "date": "2026-12-16",
+      "score": 2,
+      "close": 1268.5
+    },
+    {
+      "ticker": "CVNA",
+      "date": "2026-12-16",
+      "score": 1,
+      "close": 79.66
+    },
+    {
+      "ticker": "VZ",
+      "date": "2026-12-16",
+      "score": 1,
+      "close": 50.11
+    },
+    {
+      "ticker": "CASY",
+      "date": "2026-12-16",
+      "score": 1,
+      "close": 775.7
+    },
     {
       "ticker": "MKTX",
       "date": "2026-12-15",
@@ -9,52 +63,40 @@
       "close": 167.12
     },
     {
-      "ticker": "DG",
-      "date": "2026-12-15",
-      "score": 2,
-      "close": 140.44
-    },
-    {
       "ticker": "DUOL",
       "date": "2026-12-15",
       "score": 2,
-      "close": 172.18
+      "close": 176.68
     },
     {
-      "ticker": "CVNA",
+      "ticker": "CPNG",
       "date": "2026-12-15",
       "score": 1,
-      "close": 77.37
+      "close": 18.05
     },
     {
       "ticker": "THC",
       "date": "2026-12-15",
       "score": 1,
-      "close": 295.11
-    },
-    {
-      "ticker": "MOD",
-      "date": "2026-12-15",
-      "score": 1,
-      "close": 253.21
+      "close": 297.24
     },
     {
       "ticker": "OC",
       "date": "2026-12-14",
       "score": 2,
-      "close": 129.26
+      "close": 129.94
     },
     {
       "ticker": "BB",
       "date": "2026-12-14",
       "score": 2,
-      "close": 11.71
+      "close": 12.72
     },
     {
       "ticker": "AMT",
       "date": "2026-12-14",
       "score": 1,
-      "close": 196.13
+      "close": 198.26
     }
   ]
 }
