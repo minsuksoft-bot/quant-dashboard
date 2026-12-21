@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 23:46:09",
+  "generated_at": "2026-12-21 00:16:55",
   "lookback_days": 5,
   "signals": [
     {
@@ -55,48 +55,6 @@
       "date": "2026-12-16",
       "score": 1,
       "close": 775.7
-    },
-    {
-      "ticker": "MKTX",
-      "date": "2026-12-15",
-      "score": 3,
-      "close": 167.12
-    },
-    {
-      "ticker": "DUOL",
-      "date": "2026-12-15",
-      "score": 2,
-      "close": 176.68
-    },
-    {
-      "ticker": "CPNG",
-      "date": "2026-12-15",
-      "score": 1,
-      "close": 18.05
-    },
-    {
-      "ticker": "THC",
-      "date": "2026-12-15",
-      "score": 1,
-      "close": 297.24
-    },
-    {
-      "ticker": "OC",
-      "date": "2026-12-14",
-      "score": 2,
-      "close": 129.94
-    },
-    {
-      "ticker": "BB",
-      "date": "2026-12-14",
-      "score": 2,
-      "close": 12.72
-    },
-    {
-      "ticker": "AMT",
-      "date": "2026-12-14",
-      "score": 1,
-      "close": 198.26
     }
   ]
 }
