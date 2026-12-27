@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 00:58:41",
+  "generated_at": "2026-12-27 00:25:39",
   "lookback_days": 5,
   "signals": [
     {
@@ -61,30 +61,6 @@
       "date": "2026-12-22",
       "score": 1,
       "close": 131.49
-    },
-    {
-      "ticker": "PDD",
-      "date": "2026-12-21",
-      "score": 3,
-      "close": 90.13
-    },
-    {
-      "ticker": "BSX",
-      "date": "2026-12-21",
-      "score": 1,
-      "close": 47.05
-    },
-    {
-      "ticker": "PCG",
-      "date": "2026-12-21",
-      "score": 1,
-      "close": 15.01
-    },
-    {
-      "ticker": "CASY",
-      "date": "2026-12-21",
-      "score": 1,
-      "close": 783.73
     }
   ]
 }
