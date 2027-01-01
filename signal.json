@@ -1,5 +1,72 @@
 {
-  "generated_at": "2026-12-31 01:32:15",
+  "generated_at": "2027-01-01 01:49:18",
   "lookback_days": 5,
-  "signals": []
+  "signals": [
+    {
+      "ticker": "CACI",
+      "date": "2026-12-28",
+      "score": 3,
+      "close": 722.74
+    },
+    {
+      "ticker": "CCL",
+      "date": "2026-12-28",
+      "score": 2,
+      "close": 30.23
+    },
+    {
+      "ticker": "ONC",
+      "date": "2026-12-28",
+      "score": 2,
+      "close": 455.67
+    },
+    {
+      "ticker": "PLTR",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 212.92
+    },
+    {
+      "ticker": "IBM",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 285.59
+    },
+    {
+      "ticker": "CSCO",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 137.38
+    },
+    {
+      "ticker": "NET",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 417.01
+    },
+    {
+      "ticker": "LHX",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 275.91
+    },
+    {
+      "ticker": "DGX",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 273.63
+    },
+    {
+      "ticker": "FFIV",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 465.82
+    },
+    {
+      "ticker": "GEN",
+      "date": "2026-12-28",
+      "score": 1,
+      "close": 34.86
+    }
+  ]
 }
